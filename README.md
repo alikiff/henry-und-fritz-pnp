@@ -2,6 +2,8 @@
 
 Eine einfache statische Website mit selbst gemachten Print-&-Play-Spielen (PDF zum Ausdrucken).
 
+Online: https://alikiff.github.io/henry-und-fritz-pnp/ (GitHub Pages, Branch `main`, Ordner `/`). Jeder Push auf `main` aktualisiert die Seite.
+
 ## Aufbau
 
 - `index.html` – die Seite mit der Spieleliste
