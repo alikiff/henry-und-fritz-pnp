@@ -1,0 +1,19 @@
+# Henris und Fritz' Print & Play Sammlung (Deutsch)
+
+Eine einfache statische Website mit selbst gemachten Print-&-Play-Spielen (PDF zum Ausdrucken).
+
+## Aufbau
+
+- `index.html` – die Seite mit der Spieleliste
+- `style.css` – das Aussehen
+- `pdfs/` – die Spiele als PDF
+
+## Ein Spiel hinzufügen
+
+1. PDF nach `pdfs/` kopieren (Dateiname klein, ohne Leer- und Sonderzeichen, z. B. `mein-spiel.pdf`).
+2. In `index.html` einen `<li><article class="game">…</article></li>`-Block kopieren und Titel,
+   Beschreibung, Infos und Link anpassen.
+
+## Ansehen
+
+`index.html` einfach im Browser öffnen, ein Server ist nicht nötig.
