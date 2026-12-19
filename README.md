@@ -1,6 +1,6 @@
 # Henris und Fritz' Print & Play Sammlung (Deutsch)
 
-Eine einfache statische Website mit selbst gemachten Print-&-Play-Spielen (PDF zum Ausdrucken).
+Eine einfache statische Website mit Print-&-Play-Spielen, die wir uns gemeinsam mit KI (Claude) ausgedacht haben (PDF zum Ausdrucken).
 
 Online: https://alikiff.github.io/henry-und-fritz-pnp/ (GitHub Pages, Branch `main`, Ordner `/`). Jeder Push auf `main` aktualisiert die Seite.
 
