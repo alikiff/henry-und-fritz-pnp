@@ -131,3 +131,36 @@ h2 {
   font-size: .9rem;
   color: var(--muted);
 }
+
+.theme-earth { border-top-color: #b07a4f; }
+.theme-sun { border-top-color: #f2c94c; }
+
+.variant {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed #d5dbe3;
+}
+
+.variant h4 {
+  margin: 0 0 .5rem;
+  font-size: 1rem;
+}
+
+.downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+
+.download.secondary {
+  background: transparent;
+  color: var(--sea);
+  border: 2px solid var(--sea-light);
+  padding: .5rem 1rem;
+}
+
+.download.secondary:hover,
+.download.secondary:focus-visible {
+  background: var(--sea-light);
+  color: #fff;
+}

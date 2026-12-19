@@ -1,4 +1,4 @@
-# Henris und Fritz' Print & Play Sammlung (Deutsch)
+# Henrys und Fritz' Print & Play Sammlung (Deutsch)
 
 Eine einfache statische Website mit selbst gemachten Print-&-Play-Spielen (PDF zum Ausdrucken).
 
