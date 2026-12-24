@@ -15,6 +15,9 @@ Online: https://alikiff.github.io/henry-und-fritz-pnp/ (GitHub Pages, Branch `ma
 1. PDF nach `pdfs/` kopieren (Dateiname klein, ohne Leer- und Sonderzeichen, z. B. `mein-spiel.pdf`).
 2. In `index.html` einen `<li><article class="game">…</article></li>`-Block kopieren und Titel,
    Beschreibung, Infos und Link anpassen.
+3. Angelspiele stehen zuerst, sortiert von einfach nach schwer (`<p class="level">`: Einfach, Mittel,
+   Für Geübte). Zurzeit: Fritz fischt!, Leinen los! Solo, Leinen los! (Grundspiel, Eismeer, Saga).
+   Alle anderen Spiele kommen unter „Weitere Spiele“.
 
 ## Ansehen
 

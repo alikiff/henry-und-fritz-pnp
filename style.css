@@ -91,6 +91,13 @@ h2 {
 
 .game p { margin: 0 0 .75rem; }
 
+.game .level {
+  margin: 0 0 .35rem;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--sea);
+}
+
 .facts {
   list-style: none;
   padding: 0;
