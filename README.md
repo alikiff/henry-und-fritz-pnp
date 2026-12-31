@@ -9,6 +9,7 @@ Online: https://alikiff.github.io/henry-und-fritz-pnp/ (GitHub Pages, Branch `ma
 - `index.html` – die Seite mit der Spieleliste
 - `style.css` – das Aussehen
 - `pdfs/` – die Spiele als PDF
+- `digital/` – zwei Browserspiele als Ableger, ganz unten auf der Seite
 
 ## Ein Spiel hinzufügen
 
@@ -18,6 +19,16 @@ Online: https://alikiff.github.io/henry-und-fritz-pnp/ (GitHub Pages, Branch `ma
 3. Angelspiele stehen zuerst, sortiert von einfach nach schwer (`<p class="level">`: Einfach, Mittel,
    Für Geübte). Zurzeit: Fritz fischt!, Leinen los! Solo, Leinen los! (Grundspiel, Eismeer, Saga).
    Alle anderen Spiele kommen unter „Weitere Spiele“.
+
+## Bildschirmspiele (Ableger)
+
+Die Seite bleibt eine Print-&-Play-Seite. Browserspiele stehen nur im letzten Abschnitt („Kleiner Ausflug“).
+
+- `digital/blubberbucht/` – Die Blubberbucht Extended. Die Vorlesestimmen stecken in `stimmen-1.json` bis `stimmen-3.json`.
+- `digital/ab-in-die-tiefe-3d/` – Ab in die Tiefe! 3D, alles in einer Datei.
+- `digital/LIZENZEN.txt` – Lizenzen der verwendeten Schriften und von three.js.
+
+Die Blubberbucht braucht wegen der Stimmen einen Server, z. B. `python3 -m http.server`.
 
 ## Ansehen
 
